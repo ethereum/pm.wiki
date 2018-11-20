@@ -15,3 +15,10 @@ This issue is meant to track the progress of client implementation and tests of 
 | [Pantheon](https://github.com/PegaSysEng/pantheon/)  | :white_check_mark: Yes | :white_check_mark: Yes | :white_check_mark: [Yes](https://github.com/PegaSysEng/pantheon/pull/19) | :white_check_mark: [Yes](https://github.com/PegaSysEng/pantheon/pull/10) | :white_check_mark: Yes | No
 
 ## [Test Cases Spreadsheet](https://docs.google.com/spreadsheets/d/1xat7UI8GtB4ZGVdlK5_XQSHJZaMThi4SrlcL8XMZb5Q/edit#gid=1811198384)
+
+
+- [extcodehash cases](https://docs.google.com/spreadsheets/d/1xat7UI8GtB4ZGVdlK5_XQSHJZaMThi4SrlcL8XMZb5Q/edit?pli=1#gid=1811198384)
+- [bitshift cases](https://docs.google.com/spreadsheets/d/1xat7UI8GtB4ZGVdlK5_XQSHJZaMThi4SrlcL8XMZb5Q/edit?pli=1#gid=2010405893)
+- [sstore cases](https://docs.google.com/spreadsheets/d/1xat7UI8GtB4ZGVdlK5_XQSHJZaMThi4SrlcL8XMZb5Q/edit?pli=1#gid=878289780)
+- [create2 cases](https://docs.google.com/spreadsheets/d/1xat7UI8GtB4ZGVdlK5_XQSHJZaMThi4SrlcL8XMZb5Q/edit?pli=1#gid=1872446916)
+- [difficulty change and reward change related](https://docs.google.com/spreadsheets/d/1xat7UI8GtB4ZGVdlK5_XQSHJZaMThi4SrlcL8XMZb5Q/edit?pli=1#gid=1197466216)
