@@ -1,5 +1,9 @@
 This issue is meant to track the progress of client implementation and tests of the EIPs for the upcoming Constantinople hard fork.
 
+EIP 1283 will be deactivated with Constantinople 2 / Petersburg update which will happen on the same block on Ethereum mainnet.
+
+The date and block for the Constantinople upgrade have been set to **27 February 2019**, block number **7.280.000**.
+
 ## Client Implementations
 
 | Client  | [EIP 145: Bitwise shifting instructions in EVM](https://eips.ethereum.org/EIPS/eip-145) | [EIP 1014: Skinny CREATE2](https://eips.ethereum.org/EIPS/eip-1014) | [EIP 1052: EXTCODEHASH Opcode](https://eips.ethereum.org/EIPS/eip-1052) | [EIP 1283: Net gas metering for SSTORE without dirty maps (replaces 1087)](https://eips.ethereum.org/EIPS/eip-1283) | [EIP 1234: Constantinople Difficulty Bomb Delay and Block Reward Adjustment](https://eips.ethereum.org/EIPS/eip-1234) | Meta Release Issue/PR | 
